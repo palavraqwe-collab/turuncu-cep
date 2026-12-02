@@ -68,6 +68,7 @@
       "@type": "FAQPage",
       "mainEntity": [
         {"@type": "Question", "name": "Çorlu'da iPhone ekran değişimi ne kadar sürer?", "acceptedAnswer": {"@type": "Answer", "text": "Parça stokta ise ekran ve batarya değişimi genellikle 30 dakika içinde yapılır; beklerken teslim alabilirsiniz."}},
+        {"@type": "Question", "name": "Telefonumu satmak için mağazaya gelmem şart mı?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Fiyatı WhatsApp'tan ya da telefonla öğrenin; anlaşırsak Çorlu ve çevresinde telefonunuzu adresinizden alıyoruz."}},
         {"@type": "Question", "name": "Tamir için fiyatı önceden öğrenebilir miyim?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Bizi arayın ya da cihazınızın modelini ve arızayı WhatsApp'tan yazın, size net fiyat ve süre bildiririz."}},
         {"@type": "Question", "name": "İkinci el telefonumu satabilir miyim?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Cihazınızı mağazada kontrol edip aynı gün nakit ödeme yapıyoruz. Sitedeki teklif formuyla ön fiyat alabilirsiniz."}},
         {"@type": "Question", "name": "Sattığınız telefonlar garantili mi?", "acceptedAnswer": {"@type": "Answer", "text": "Sattığımız cihazlar garantimiz altındadır; garanti süresi ve kapsamı satışta yazılı olarak belirtilir."}},
@@ -95,6 +96,7 @@ h1,h2,h3{margin:0;font-weight:700;letter-spacing:-.025em;line-height:1.06;word-s
 h2{font-size:clamp(36px,5.6vw,68px)}
 .ara{color:var(--gri);font-size:clamp(18px,1.7vw,22px);line-height:1.45;max-width:640px;letter-spacing:-.01em;margin:18px 0 0}
 section{padding:130px 0}
+@media(max-width:700px){section{padding:64px 0}.hero{min-height:auto;padding:110px 0 40px}}
 .orta{text-align:center}.orta .ara{margin-left:auto;margin-right:auto}
 .ico{width:22px;height:22px;flex:none}
 .parlak{background:linear-gradient(100deg,#ffb067 0%,#ff6b00 45%,#ff3d00 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -415,9 +417,10 @@ footer a:hover{color:#fff}
 <section id="alim-satim" class="alim"><div class="w">
   <div class="gor">
     <h2>Telefonunuz<br><span class="parlak">ne eder?</span></h2>
-    <p class="ara">Seçin, gönderin, fiyatınız WhatsApp'tan gelsin; isterseniz 0544 340 59 59'u arayın. Beğenirseniz mağazada kontrol edip aynı gün ödüyoruz.</p>
+    <p class="ara">Seçin, gönderin, fiyatınız WhatsApp'tan gelsin; isterseniz 0544 340 59 59'u arayın. Fiyatı beğenirseniz telefonu mağazaya getirin ya da biz adresinizden gelip alalım.</p>
     <ul class="ozellik">
       <li><svg class="ico"><use href="#i-para"/></svg><span><b>Aynı gün nakit</b>Kontrolden sonra ödeme hemen yapılır.</span></li>
+      <li><svg class="ico"><use href="#i-konum"/></svg><span><b>Adresinizden alıyoruz</b>Mağazaya gelmenize gerek yok. Çorlu ve çevresinde telefonunuzu adresinizden alıyoruz.</span></li>
       <li><svg class="ico"><use href="#i-takas"/></svg><span><b>Takas</b>Eski telefonunuzu yenisine sayıyoruz.</span></li>
       <li><svg class="ico"><use href="#i-kalkan"/></svg><span><b>Garantili satış</b>Sattığımız her cihaz garantimiz altında; şartlar satışta yazılı verilir.</span></li>
     </ul>
@@ -425,12 +428,13 @@ footer a:hover{color:#fff}
   </div>
   <form class="sihir gor" id="sihir" novalidate>
     <h3>Fiyat teklifi alın</h3>
-    <p>Mağazaya gelmeden, bir dakikada.</p>
+    <p>Mağazaya gelmeden, bir dakikada. İsterseniz telefonu adresinizden alırız.</p>
     <div class="adim"><span>Marka</span><div class="secim" data-ad="Marka"><button type="button" aria-pressed="true">Apple</button><button type="button">Samsung</button><button type="button">Xiaomi</button><button type="button">Redmi</button><button type="button">Tecno</button><button type="button">Diğer</button></div></div>
     <div class="adim"><span>Model</span><input id="model" placeholder="Örneğin iPhone 13 Pro" autocomplete="off"></div>
     <div class="adim"><span>Hafıza</span><div class="secim" data-ad="Hafıza"><button type="button">64 GB</button><button type="button" aria-pressed="true">128 GB</button><button type="button">256 GB</button><button type="button">512 GB+</button></div></div>
     <div class="adim"><span>Pil sağlığı</span><div class="secim" data-ad="Pil sağlığı"><button type="button" aria-pressed="true">%90 ve üstü</button><button type="button">%80–89</button><button type="button">%80 altı</button><button type="button">Bilmiyorum</button></div></div>
     <div class="adim"><span>Görünüm</span><div class="secim" data-ad="Görünüm"><button type="button" aria-pressed="true">Kusursuz</button><button type="button">Hafif çizik</button><button type="button">Belirgin çizik / ezik</button><button type="button">Parça değişmiş</button></div></div>
+    <div class="adim"><span>Teslim</span><div class="secim" data-ad="Teslim"><button type="button" aria-pressed="true">Mağazaya getiririm</button><button type="button">Adresimden alın</button></div></div>
     <button class="hap hap-wa" type="submit"><svg class="ico"><use href="#b-wa"/></svg>WhatsApp'tan teklif isteyin</button>
     <div class="uyari" id="uyari" role="status"></div>
   </form>
@@ -468,6 +472,7 @@ footer a:hover{color:#fff}
     <details><summary>Çorlu'da iPhone ekran değişimi ne kadar sürer?</summary><p>Parça stokta ise ekran ve batarya değişimi genellikle 30 dakika içinde yapılır; beklerken teslim alabilirsiniz.</p></details>
     <details><summary>Tamir için fiyatı önceden öğrenebilir miyim?</summary><p>Evet. Bizi arayın ya da cihazınızın modelini ve arızayı WhatsApp'tan yazın, size net fiyat ve süre bildiririz.</p></details>
     <details><summary>İkinci el telefonumu satabilir miyim?</summary><p>Evet. Cihazınızı mağazada kontrol edip aynı gün nakit ödeme yapıyoruz. Teklif formuyla ön fiyat alabilirsiniz.</p></details>
+    <details><summary>Telefonumu satmak için mağazaya gelmem şart mı?</summary><p>Hayır. Fiyatı WhatsApp'tan ya da telefonla öğrenin; anlaşırsak Çorlu ve çevresinde telefonunuzu adresinizden alıyoruz.</p></details>
     <details><summary>Sattığınız telefonlar garantili mi?</summary><p>Sattığımız cihazlar garantimiz altındadır; garanti süresi ve kapsamı satışta yazılı olarak belirtilir.</p></details>
     <details><summary>Çerkezköy, Kapaklı veya Ergene'den geliyorum, hizmet veriyor musunuz?</summary><p>Evet. Çorlu'daki iki mağazamıza Çerkezköy, Kapaklı, Ergene ve çevre ilçelerden gelen müşterilerimize aynı gün hizmet veriyoruz.</p></details>
   </div>
@@ -487,7 +492,7 @@ footer a:hover{color:#fff}
           <li><svg class="ico"><use href="#i-tel"/></svg><a href="tel:05443405959">0544 340 59 59</a></li>
         </ul>
         <div class="dug">
-          <a class="hap hap-tur" href="https://www.google.com/maps/dir/?api=1&amp;destination=41.1597913,27.8005817" target="_blank" rel="noopener">Yol tarifi alın</a>
+          <a class="hap hap-tur" href="https://www.google.com/maps/dir/?api=1&amp;destination=Turuncu+%C4%B0leti%C5%9Fim+%C3%87orlu+Cep+Telefonu+%26+Aksesuar+Lensun+Bayi" target="_blank" rel="noopener">Yol tarifi alın</a>
           <a class="hap hap-cam" href="tel:05443405959"><svg class="ico" style="width:18px;height:18px"><use href="#i-tel"/></svg>Ara</a><a class="hap hap-cam" href="https://wa.me/905443405959" target="_blank" rel="noopener"><svg class="ico" style="width:18px;height:18px;color:var(--wa)"><use href="#b-wa"/></svg>WhatsApp</a>
         </div>
       </div>
@@ -502,7 +507,7 @@ footer a:hover{color:#fff}
           <li><svg class="ico"><use href="#i-tel"/></svg><a href="tel:05423323696">0542 332 36 96</a></li>
         </ul>
         <div class="dug">
-          <a class="hap hap-tur" href="https://www.google.com/maps/dir/?api=1&amp;destination=41.1582994,27.7994459" target="_blank" rel="noopener">Yol tarifi alın</a>
+          <a class="hap hap-tur" href="https://www.google.com/maps/dir/?api=1&amp;destination=Turuncu+%C4%B0leti%C5%9Fim+Cep+Telefonu+Teknik+Servis" target="_blank" rel="noopener">Yol tarifi alın</a>
           <a class="hap hap-cam" href="tel:05423323696"><svg class="ico" style="width:18px;height:18px"><use href="#i-tel"/></svg>Ara</a><a class="hap hap-cam" href="https://wa.me/905423323696" target="_blank" rel="noopener"><svg class="ico" style="width:18px;height:18px;color:var(--wa)"><use href="#b-wa"/></svg>WhatsApp</a>
         </div>
       </div>
