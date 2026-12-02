@@ -68,7 +68,7 @@
       "@type": "FAQPage",
       "mainEntity": [
         {"@type": "Question", "name": "Çorlu'da iPhone ekran değişimi ne kadar sürer?", "acceptedAnswer": {"@type": "Answer", "text": "Parça stokta ise ekran ve batarya değişimi genellikle 30 dakika içinde yapılır; beklerken teslim alabilirsiniz."}},
-        {"@type": "Question", "name": "Tamir için fiyatı önceden öğrenebilir miyim?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Cihazınızın modelini ve arızayı WhatsApp'tan yazmanız yeterli, size net fiyat ve süre bildiririz."}},
+        {"@type": "Question", "name": "Tamir için fiyatı önceden öğrenebilir miyim?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Bizi arayın ya da cihazınızın modelini ve arızayı WhatsApp'tan yazın, size net fiyat ve süre bildiririz."}},
         {"@type": "Question", "name": "İkinci el telefonumu satabilir miyim?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Cihazınızı mağazada kontrol edip aynı gün nakit ödeme yapıyoruz. Sitedeki teklif formuyla ön fiyat alabilirsiniz."}},
         {"@type": "Question", "name": "Sattığınız telefonlar garantili mi?", "acceptedAnswer": {"@type": "Answer", "text": "Sattığımız cihazlar garantimiz altındadır; garanti süresi ve kapsamı satışta yazılı olarak belirtilir."}},
         {"@type": "Question", "name": "Çerkezköy, Kapaklı veya Ergene'den geliyorum, hizmet veriyor musunuz?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Çorlu'daki iki şubemize Çerkezköy, Kapaklı, Ergene ve çevre ilçelerden gelen müşterilerimize aynı gün hizmet veriyoruz."}}
@@ -107,6 +107,7 @@ section{padding:130px 0}
 .hap-tur{background:var(--tur);color:#fff}
 .hap-tur:hover{box-shadow:0 0 34px 2px var(--parla)}
 .hap-wa{background:var(--wa);color:#04210f}
+.ust-ara{margin-right:4px}@media(max-width:700px){.ust-ara span{display:none}.ust-ara{padding-left:14px;padding-right:14px}}.dug{flex-wrap:wrap}
 .hap-cam{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);color:var(--beyaz);backdrop-filter:blur(10px)}
 
 header{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(0,0,0,.72);backdrop-filter:saturate(1.8) blur(20px);border-bottom:1px solid rgba(255,255,255,.08)}
@@ -276,7 +277,7 @@ details p{margin:0 0 24px;color:var(--gri)}
 .sube .dug{display:flex;gap:10px;flex-wrap:wrap}
 .sube .hap{padding:12px 20px;font-size:15px}
 .harita{aspect-ratio:16/8;position:relative;background:var(--kutu2)}
-.harita iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:invert(.9) hue-rotate(180deg) saturate(.6)}
+.harita iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:none}
 .harita button{position:absolute;inset:0;width:100%;border:0;cursor:pointer;color:#fff;font:600 15px "Inter Tight",sans-serif;background:radial-gradient(circle at 50% 60%,rgba(255,107,0,.25),transparent 60%),repeating-linear-gradient(0deg,transparent 0 46px,rgba(255,255,255,.04) 46px 47px),repeating-linear-gradient(90deg,transparent 0 46px,rgba(255,255,255,.04) 46px 47px),var(--kutu2);display:grid;place-items:center}
 .harita button span{display:flex;align-items:center;gap:10px;background:rgba(0,0,0,.6);border:1px solid rgba(255,255,255,.15);padding:12px 20px;border-radius:999px;backdrop-filter:blur(8px)}
 
@@ -330,7 +331,7 @@ footer a:hover{color:#fff}
       <a class="m m-tt" href="https://www.tiktok.com/@turuncu.cep" target="_blank" rel="noopener" aria-label="TikTok"><svg><use href="#b-tt"/></svg></a>
       <a class="m m-sh" href="https://turuncuiletisim.sahibinden.com/" target="_blank" rel="noopener" aria-label="Sahibinden mağazası">s</a>
     </span>
-    <a class="hap hap-wa" href="https://wa.me/905443405959" target="_blank" rel="noopener"><svg class="ico" style="width:18px;height:18px"><use href="#b-wa"/></svg>WhatsApp</a>
+    <a class="hap hap-cam ust-ara" href="tel:05443405959"><svg class="ico" style="width:18px;height:18px"><use href="#i-tel"/></svg><span>0544 340 59 59</span></a><a class="hap hap-wa" href="https://wa.me/905443405959" target="_blank" rel="noopener"><svg class="ico" style="width:18px;height:18px"><use href="#b-wa"/></svg>WhatsApp</a>
   </div>
 </div></header>
 
@@ -341,7 +342,8 @@ footer a:hover{color:#fff}
     <h1>Telefonunuz için<br><span class="parlak">en doğru adres.</span></h1>
     <p class="ara">Ekranınız 30 dakikada yenilenir. Telefonunuz değerinde alınır. Aldığınız telefon garantili olur.</p>
     <div class="cta">
-      <a class="hap hap-tur" href="https://wa.me/905443405959?text=Merhaba,%20fiyat%20almak%20istiyorum." target="_blank" rel="noopener">WhatsApp'tan fiyat alın</a>
+      <a class="hap hap-tur" href="tel:05443405959"><svg class="ico" style="width:18px;height:18px"><use href="#i-tel"/></svg>Hemen arayın</a>
+      <a class="hap hap-cam" href="https://wa.me/905443405959?text=Merhaba,%20fiyat%20almak%20istiyorum." target="_blank" rel="noopener"><svg class="ico" style="width:18px;height:18px;color:var(--wa)"><use href="#b-wa"/></svg>WhatsApp'tan yazın</a>
       <a class="hap hap-cam" href="#subeler">Mağazaya gelin</a>
     </div>
   </div>
@@ -413,7 +415,7 @@ footer a:hover{color:#fff}
 <section id="alim-satim" class="alim"><div class="w">
   <div class="gor">
     <h2>Telefonunuz<br><span class="parlak">ne eder?</span></h2>
-    <p class="ara">Seçin, gönderin, fiyatınız WhatsApp'tan gelsin. Beğenirseniz mağazada kontrol edip aynı gün ödüyoruz.</p>
+    <p class="ara">Seçin, gönderin, fiyatınız WhatsApp'tan gelsin; isterseniz 0544 340 59 59'u arayın. Beğenirseniz mağazada kontrol edip aynı gün ödüyoruz.</p>
     <ul class="ozellik">
       <li><svg class="ico"><use href="#i-para"/></svg><span><b>Aynı gün nakit</b>Kontrolden sonra ödeme hemen yapılır.</span></li>
       <li><svg class="ico"><use href="#i-takas"/></svg><span><b>Takas</b>Eski telefonunuzu yenisine sayıyoruz.</span></li>
@@ -464,7 +466,7 @@ footer a:hover{color:#fff}
   <div class="gor">
     <h2 style="font-size:clamp(30px,3.4vw,42px);margin-bottom:14px">Sık sorulanlar</h2>
     <details><summary>Çorlu'da iPhone ekran değişimi ne kadar sürer?</summary><p>Parça stokta ise ekran ve batarya değişimi genellikle 30 dakika içinde yapılır; beklerken teslim alabilirsiniz.</p></details>
-    <details><summary>Tamir için fiyatı önceden öğrenebilir miyim?</summary><p>Evet. Cihazınızın modelini ve arızayı WhatsApp'tan yazmanız yeterli, size net fiyat ve süre bildiririz.</p></details>
+    <details><summary>Tamir için fiyatı önceden öğrenebilir miyim?</summary><p>Evet. Bizi arayın ya da cihazınızın modelini ve arızayı WhatsApp'tan yazın, size net fiyat ve süre bildiririz.</p></details>
     <details><summary>İkinci el telefonumu satabilir miyim?</summary><p>Evet. Cihazınızı mağazada kontrol edip aynı gün nakit ödeme yapıyoruz. Teklif formuyla ön fiyat alabilirsiniz.</p></details>
     <details><summary>Sattığınız telefonlar garantili mi?</summary><p>Sattığımız cihazlar garantimiz altındadır; garanti süresi ve kapsamı satışta yazılı olarak belirtilir.</p></details>
     <details><summary>Çerkezköy, Kapaklı veya Ergene'den geliyorum, hizmet veriyor musunuz?</summary><p>Evet. Çorlu'daki iki mağazamıza Çerkezköy, Kapaklı, Ergene ve çevre ilçelerden gelen müşterilerimize aynı gün hizmet veriyoruz.</p></details>
@@ -476,7 +478,7 @@ footer a:hover{color:#fff}
   <p class="ara">İkisi de Çorlu Reşadiye'de. Pazartesiden cumartesiye 09:00–21:00 açığız.</p></div>
   <div class="subeler">
     <article class="sube gor">
-      <div class="harita" data-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3009.45892837315!2d27.8005817!3d41.1597913!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14b4e776d7836cc3%3A0x40f203de69cc9d68!2sTuruncu%20%C4%B0leti%C5%9Fim%20%C3%87orlu%20Cep%20Telefonu%20%26%20Aksesuar%20Lensun%20Bayi!5e0!3m2!1str!2str!4v1710000000000!5m2!1str!2str"><button type="button" onclick="haritaAc(this)"><span><svg class="ico"><use href="#i-konum"/></svg>Haritayı açın</span></button></div>
+      <div class="harita"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3009.45892837315!2d27.8005817!3d41.1597913!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14b4e776d7836cc3%3A0x40f203de69cc9d68!2sTuruncu%20%C4%B0leti%C5%9Fim%20%C3%87orlu%20Cep%20Telefonu%20%26%20Aksesuar%20Lensun%20Bayi!5e0!3m2!1str!2str!4v1710000000000!5m2!1str!2str" loading="lazy" title="Mağaza haritası" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
       <div class="ic">
         <span class="yer">Belediye yanı</span><h3>Kumyol Caddesi</h3>
         <ul>
@@ -485,13 +487,13 @@ footer a:hover{color:#fff}
           <li><svg class="ico"><use href="#i-tel"/></svg><a href="tel:05443405959">0544 340 59 59</a></li>
         </ul>
         <div class="dug">
-          <a class="hap hap-tur" href="https://www.google.com/maps/place/Turuncu+%C4%B0leti%C5%9Fim+%C3%87orlu+Cep+Telefonu+%26+Aksesuar+Lensun+Bayi/@41.1597913,27.8005817,18.75z" target="_blank" rel="noopener">Yol tarifi alın</a>
-          <a class="hap hap-cam" href="https://wa.me/905443405959" target="_blank" rel="noopener"><svg class="ico" style="width:18px;height:18px;color:var(--wa)"><use href="#b-wa"/></svg>WhatsApp</a>
+          <a class="hap hap-tur" href="https://www.google.com/maps/dir/?api=1&amp;destination=41.1597913,27.8005817" target="_blank" rel="noopener">Yol tarifi alın</a>
+          <a class="hap hap-cam" href="tel:05443405959"><svg class="ico" style="width:18px;height:18px"><use href="#i-tel"/></svg>Ara</a><a class="hap hap-cam" href="https://wa.me/905443405959" target="_blank" rel="noopener"><svg class="ico" style="width:18px;height:18px;color:var(--wa)"><use href="#b-wa"/></svg>WhatsApp</a>
         </div>
       </div>
     </article>
     <article class="sube gor">
-      <div class="harita" data-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3009.45892837315!2d27.7994459!3d41.1582994!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14b4e7dfabaacf95%3A0xef4b6f797d899423!2sTuruncu%20%C4%B0leti%C5%9Fim%20Cep%20Telefonu%20Teknik%20Servis!5e0!3m2!1str!2str!4v1710000000000!5m2!1str!2str"><button type="button" onclick="haritaAc(this)"><span><svg class="ico"><use href="#i-konum"/></svg>Haritayı açın</span></button></div>
+      <div class="harita"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3009.45892837315!2d27.7994459!3d41.1582994!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14b4e7dfabaacf95%3A0xef4b6f797d899423!2sTuruncu%20%C4%B0leti%C5%9Fim%20Cep%20Telefonu%20Teknik%20Servis!5e0!3m2!1str!2str!4v1710000000000!5m2!1str!2str" loading="lazy" title="Mağaza haritası" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
       <div class="ic">
         <span class="yer">Türbe yanı</span><h3>Mandıracı Caddesi</h3>
         <ul>
@@ -500,8 +502,8 @@ footer a:hover{color:#fff}
           <li><svg class="ico"><use href="#i-tel"/></svg><a href="tel:05423323696">0542 332 36 96</a></li>
         </ul>
         <div class="dug">
-          <a class="hap hap-tur" href="https://www.google.com/maps/place/Turuncu+%C4%B0leti%C5%9Fim+Cep+Telefonu+Teknik+Servis/@41.1582994,27.7994459,19.25z" target="_blank" rel="noopener">Yol tarifi alın</a>
-          <a class="hap hap-cam" href="https://wa.me/905423323696" target="_blank" rel="noopener"><svg class="ico" style="width:18px;height:18px;color:var(--wa)"><use href="#b-wa"/></svg>WhatsApp</a>
+          <a class="hap hap-tur" href="https://www.google.com/maps/dir/?api=1&amp;destination=41.1582994,27.7994459" target="_blank" rel="noopener">Yol tarifi alın</a>
+          <a class="hap hap-cam" href="tel:05423323696"><svg class="ico" style="width:18px;height:18px"><use href="#i-tel"/></svg>Ara</a><a class="hap hap-cam" href="https://wa.me/905423323696" target="_blank" rel="noopener"><svg class="ico" style="width:18px;height:18px;color:var(--wa)"><use href="#b-wa"/></svg>WhatsApp</a>
         </div>
       </div>
     </article>
@@ -529,7 +531,7 @@ footer a:hover{color:#fff}
 <div class="mobil">
   <a class="hap hap-cam" href="tel:05443405959"><svg class="ico" style="width:18px;height:18px"><use href="#i-tel"/></svg>Ara</a>
   <a class="hap hap-wa" href="https://wa.me/905443405959" target="_blank" rel="noopener"><svg class="ico" style="width:18px;height:18px"><use href="#b-wa"/></svg>WhatsApp</a>
-  <a class="hap hap-tur" href="#subeler">Yol</a>
+  <a class="hap hap-tur" href="https://www.google.com/maps/search/?api=1&amp;query=Turuncu+%C4%B0leti%C5%9Fim+%C3%87orlu" target="_blank" rel="noopener">Yol</a>
 </div>
 <a class="wa-yuzen" href="https://wa.me/905443405959" target="_blank" rel="noopener" aria-label="WhatsApp ile yazın"><svg><use href="#b-wa"/></svg></a>
 
@@ -566,7 +568,6 @@ document.getElementById('yil').textContent=new Date().getFullYear();
   var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('var');io.unobserve(en.target)}})},{rootMargin:'0px 0px -8% 0px'}):null;
   document.querySelectorAll('.gor').forEach(function(el){io?io.observe(el):el.classList.add('var')});
 })();
-function haritaAc(b){var k=b.parentNode,f=document.createElement('iframe');f.src=k.dataset.src;f.loading='lazy';f.title='Mağaza haritası';f.referrerPolicy='no-referrer-when-downgrade';k.innerHTML='';k.appendChild(f)}
 </script>
 </body>
 </html>
