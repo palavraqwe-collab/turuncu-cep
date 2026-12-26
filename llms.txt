@@ -1,13 +1,13 @@
 # Turuncu İletişim (Turuncu Cep) — Çorlu telefon tamiri ve alım satım
 
-> Turuncu İletişim, Tekirdağ Çorlu'da iki şubesi olan bir cep telefonu dükkânıdır: telefon tamiri (ekran, batarya, şarj soketi, anakart, arka cam, kamera ve ses, sıvı teması), veri aktarımı, sıfır ve ikinci el telefon alım satımı. Çerkezköy, Kapaklı, Ergene, Marmaraereğlisi ve Muratlı'dan gelen müşterilere de aynı gün hizmet verir.
+> Turuncu İletişim, Tekirdağ Çorlu'da iki şubesi olan bir cep telefonu dükkânıdır: telefon tamiri (ekran, batarya, şarj soketi, anakart, arka cam, kamera ve ses, sıvı teması), veri aktarımı, sıfır ve ikinci el telefon alım satımı, PC ve PlayStation bakımı. Çerkezköy, Kapaklı, Ergene, Marmaraereğlisi ve Muratlı'dan gelen müşterilere de aynı gün hizmet verir.
 
-Web: https://turuncucep.com/ · Son güncelleme: 2026-12-23
+Web: https://turuncucep.com/ · Son güncelleme: 2026-12-26
 
 ## Şubeler
 
 - Kumyol Caddesi Şubesi: Reşadiye Mah. Kumyol Cd. No:36 D:C, 59850 Çorlu / Tekirdağ · Telefon: 0544 340 59 59 · Pazartesi-Cumartesi 09:00-21:00
-- Mandıracı Caddesi Şubesi: Reşadiye Mah. Mandıracı Cd. No:3/C, 59850 Çorlu / Tekirdağ · Telefon: 0542 332 36 96
+- Mandıracı Caddesi Şubesi: Reşadiye Mah. Mandıracı Cd. No:3/C, 59850 Çorlu / Tekirdağ · Telefon: 0542 332 36 96 · Pazartesi-Cumartesi 09:00-21:00
 
 ## Hizmetler
 
@@ -21,6 +21,8 @@ Web: https://turuncucep.com/ · Son güncelleme: 2026-12-23
 - Eski telefondan yenisine veri aktarımı
 - Sıfır ve garantili ikinci el telefon satışı
 - İkinci el telefon alımı: mağazada kontrol, aynı gün nakit ödeme; Çorlu ve çevresinde adresten alım
+- PS5 ve PS4 temizliği: toz ve fan temizliği, termal macun yenileme, ses ve ısınma şikâyeti, SSD yükseltme
+- Bilgisayar bakımı: masaüstü ve dizüstü toz temizliği, termal macun, SSD ve RAM yükseltme, Windows kurulumu
 
 ## Sık sorulan sorular
 
@@ -51,6 +53,8 @@ Evet. Çorlu'daki iki şubemize Çerkezköy, Kapaklı, Ergene ve çevre ilçeler
 ## Bağlantılar
 
 - [Ana sayfa](https://turuncucep.com/): hizmetler, fiyat teklifi formu, şubeler ve yol tarifi
+- [PS5 ve PS4 temizliği](https://turuncucep.com/ps5-ps4-temizligi-corlu/)
+- [Bilgisayar bakımı](https://turuncucep.com/bilgisayar-bakimi-corlu/)
 - [Instagram](https://www.instagram.com/turuncu.cep/)
 - [TikTok](https://www.tiktok.com/@turuncu.cep)
 - [Sahibinden mağazası](https://turuncuiletisim.sahibinden.com/)
