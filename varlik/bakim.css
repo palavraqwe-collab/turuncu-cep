@@ -77,6 +77,12 @@ nav.menu{gap:17px;white-space:nowrap}
 .bk-glyok .bk-sabit canvas{display:none}
 .bk-glyok .bk-poster{display:block;order:2;width:100%;max-width:1100px;margin:0 auto;border-radius:var(--r1)}
 
+/* telefon tamiri: gösterge pil gibi dolar */
+.bk-tamir .bk-olc{background:rgba(255,255,255,.14);overflow:hidden}
+.bk-tamir .bk-olc i{position:absolute;inset:0 auto 0 0;top:0;width:9%;height:100%;margin:0;border:0;border-radius:9px;box-shadow:none;background:linear-gradient(90deg,#ff2a00,#ff6b00 30%,#ffa04d)}
+@media(max-width:760px){.bk-tamir .bk-kiyas{height:min(74vw,300px)}}
+.bk-tamir .bk-gos .sat b{font-variant-numeric:tabular-nums}
+
 /* ---------- tozlu / temiz sürgüsü ---------- */
 .bk-kiyas-b{padding-top:110px}
 .bk-kiyas{position:relative;margin-top:54px;height:clamp(420px,52vw,660px);border-radius:var(--r1);overflow:hidden;background:#000;border:1px solid var(--cizgi);--x:50%}
