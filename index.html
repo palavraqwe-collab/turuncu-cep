@@ -72,6 +72,7 @@
         {"@type": "Question", "name": "Telefonumu satmak için mağazaya gelmem şart mı?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Fiyatı WhatsApp'tan ya da telefonla öğrenin; anlaşırsak Çorlu ve çevresinde telefonunuzu adresinizden alıyoruz."}},
         {"@type": "Question", "name": "Tamir için fiyatı önceden öğrenebilir miyim?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Bizi arayın ya da cihazınızın modelini ve arızayı WhatsApp'tan yazın, size net fiyat ve süre bildiririz."}},
         {"@type": "Question", "name": "İkinci el telefonumu satabilir miyim?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Cihazınızı mağazada kontrol edip aynı gün nakit ödeme yapıyoruz. Sitedeki teklif formuyla ön fiyat alabilirsiniz."}},
+        {"@type": "Question", "name": "Tamirler garantili mi?", "acceptedAnswer": {"@type": "Answer", "text": "Batarya değişimi 1 yıl garantilidir. Diğer tamirlerde garanti olup olmadığı ve süresi yapılan işleme göre değişir; tamire başlamadan sorabilirsiniz."}},
         {"@type": "Question", "name": "Sattığınız telefonlar garantili mi?", "acceptedAnswer": {"@type": "Answer", "text": "Sattığımız cihazlar garantimiz altındadır; garanti süresi ve kapsamı satışta yazılı olarak belirtilir."}},
         {"@type": "Question", "name": "Çerkezköy, Kapaklı veya Ergene'den geliyorum, hizmet veriyor musunuz?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Çorlu'daki iki şubemize Çerkezköy, Kapaklı, Ergene ve çevre ilçelerden gelen müşterilerimize aynı gün hizmet veriyoruz."}},
         {"@type": "Question", "name": "PlayStation ve bilgisayar bakımı da yapıyor musunuz?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. PS5 ve PS4 temizliği ile masaüstü ve dizüstü bilgisayar bakımı yapıyoruz. Fiyat ve hangi şubeye getireceğiniz için 0544 340 59 59'u arayın."}}
@@ -307,7 +308,7 @@ footer a:hover{color:#fff}
 @media(max-width:760px){.wa-yuzen{display:none}}
 @media(prefers-reduced-motion:reduce){.serit,.hero:before,.pil-gorsel i:before{animation:none!important}.gor{opacity:1;transform:none}.vitrin,.yorumlar{overflow:auto}*{scroll-behavior:auto!important;transition:none!important}}
 </style>
-<link rel="stylesheet" href="varlik/bakim.css?v=2">
+<link rel="stylesheet" href="varlik/bakim.css?v=3">
 <link rel="stylesheet" href="varlik/mobil.css?v=2">
 </head>
 <body class="yukle">
@@ -372,6 +373,7 @@ footer a:hover{color:#fff}
   </div>
   <div class="rozetler ac">
     <span><svg class="ico"><use href="#i-saat"/></svg>30 dakikada ekran ve batarya</span>
+    <span><svg class="ico"><use href="#i-kalkan"/></svg>Bataryada 1 yıl garanti</span>
     <span><svg class="ico"><use href="#i-kalkan"/></svg>Garantili sıfır ve ikinci el</span>
     <span><svg class="ico"><use href="#i-konum"/></svg>Çorlu'da iki mağaza</span>
   </div>
@@ -419,6 +421,7 @@ footer a:hover{color:#fff}
   <div class="orta gor">
     <h2>Bozuldu mu?<br><span class="parlak">Beklerken yapalım.</span></h2>
     <p class="ara">Arızayı ücretsiz kontrol ediyoruz. Fiyatı ve süreyi işe başlamadan söylüyoruz.</p>
+    <div class="gar"><svg class="ico" aria-hidden="true"><use href="#i-kalkan"/></svg><div><strong><span class="parlak">1 yıl</span> garantili teknik servis</strong><p>Batarya değişiminde geçerlidir. Diğer tamirlerde garanti süresi işleme göre değişir.</p></div></div>
   </div>
   <div class="bento">
     <div class="k k-buyuk gor">
@@ -428,7 +431,7 @@ footer a:hover{color:#fff}
     </div>
     <div class="k k-2 k-pil gor">
       <div class="pil-gorsel" aria-hidden="true"><i></i><b></b></div>
-      <div><h3>Batarya</h3><p>Çabuk biten ya da şişen pile yenisi, 30 dakikada.</p></div>
+      <div><h3>Batarya</h3><p>Çabuk biten ya da şişen pile yenisi, 30 dakikada. 1 yıl garantili.</p></div>
     </div>
     <div class="k k-2 gor">
       <svg class="ico"><use href="#i-soket"/></svg>
@@ -519,6 +522,7 @@ footer a:hover{color:#fff}
     <details><summary>Tamir için fiyatı önceden öğrenebilir miyim?</summary><p>Evet. Bizi arayın ya da cihazınızın modelini ve arızayı WhatsApp'tan yazın, size net fiyat ve süre bildiririz.</p></details>
     <details><summary>İkinci el telefonumu satabilir miyim?</summary><p>Evet. Cihazınızı mağazada kontrol edip aynı gün nakit ödeme yapıyoruz. Teklif formuyla ön fiyat alabilirsiniz.</p></details>
     <details><summary>Telefonumu satmak için mağazaya gelmem şart mı?</summary><p>Hayır. Fiyatı WhatsApp'tan ya da telefonla öğrenin; anlaşırsak Çorlu ve çevresinde telefonunuzu adresinizden alıyoruz.</p></details>
+    <details><summary>Tamirler garantili mi?</summary><p>Batarya değişimi 1 yıl garantilidir. Diğer tamirlerde garanti olup olmadığı ve süresi yapılan işleme göre değişir; tamire başlamadan sorabilirsiniz.</p></details>
     <details><summary>Sattığınız telefonlar garantili mi?</summary><p>Sattığımız cihazlar garantimiz altındadır; garanti süresi ve kapsamı satışta yazılı olarak belirtilir.</p></details>
     <details><summary>Çerkezköy, Kapaklı veya Ergene'den geliyorum, hizmet veriyor musunuz?</summary><p>Evet. Çorlu'daki iki mağazamıza Çerkezköy, Kapaklı, Ergene ve çevre ilçelerden gelen müşterilerimize aynı gün hizmet veriyoruz.</p></details>
     <details><summary>PlayStation ve bilgisayar bakımı da yapıyor musunuz?</summary><p>Evet. PS5 ve PS4 temizliği ile masaüstü ve dizüstü bilgisayar bakımı yapıyoruz. Fiyat ve hangi şubeye getireceğiniz için 0544 340 59 59'u arayın.</p></details>

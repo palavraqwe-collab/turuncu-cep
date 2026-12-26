@@ -12,7 +12,7 @@ Web: https://turuncucep.com/ · Son güncelleme: 2026-12-26
 ## Hizmetler
 
 - Ekran ve ön cam değişimi (parça stokta ise genellikle 30 dakikada, beklerken)
-- Batarya değişimi
+- Batarya değişimi (1 yıl garantili; diğer tamirlerde garanti işleme göre değişir)
 - Şarj soketi değişimi
 - Anakart tamiri
 - Arka cam ve kasa değişimi
@@ -41,6 +41,10 @@ Evet. Bizi arayın ya da cihazınızın modelini ve arızayı WhatsApp'tan yazı
 ### İkinci el telefonumu satabilir miyim?
 
 Evet. Cihazınızı mağazada kontrol edip aynı gün nakit ödeme yapıyoruz. Sitedeki teklif formuyla ön fiyat alabilirsiniz.
+
+### Tamirler garantili mi?
+
+Batarya değişimi 1 yıl garantilidir. Diğer tamirlerde garanti olup olmadığı ve süresi yapılan işleme göre değişir; tamire başlamadan sorabilirsiniz.
 
 ### Sattığınız telefonlar garantili mi?
 

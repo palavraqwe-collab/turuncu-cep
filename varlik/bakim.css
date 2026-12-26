@@ -146,3 +146,10 @@ nav.menu{gap:17px;white-space:nowrap}
 @media(max-width:480px){.bk-form .sihir{padding:26px 20px}}
 .bk-diger{display:flex;flex-wrap:wrap;gap:14px 34px;justify-content:center;margin-top:34px}
 @media(prefers-reduced-motion:reduce){.h-bakim .pr,.bk-ip i:after{animation:none}.bk-yol a:hover img{transform:none}}
+
+.gar{display:flex;align-items:center;gap:18px;width:fit-content;max-width:100%;margin:26px auto 0;padding:18px 26px;border-radius:22px;text-align:left;background:linear-gradient(135deg,rgba(255,122,0,.2),rgba(255,122,0,.05));border:1px solid rgba(255,140,40,.4)}
+.gar .ico{flex:none;width:44px;height:44px;color:var(--tur2)}
+.gar strong{display:block;font-size:clamp(23px,2.6vw,32px);line-height:1.15;font-weight:700;letter-spacing:-.02em;color:#fff}
+.gar p{margin:6px 0 0;font-size:15px;line-height:1.4;color:#c7c7cc}
+.bk-is .gar{margin-left:0}
+@media(max-width:760px){.gar{gap:13px;padding:15px 16px;margin-top:18px}.gar .ico{width:34px;height:34px}.gar p{font-size:14px}}
